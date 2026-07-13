@@ -1,0 +1,23 @@
+# Reverse engineering captures, dumps, profiles, mitm, and private analysis.
+# Entire tree is local-only — never commit.
+/reverse-engineering/
+
+# Orchestrator / agent local state (if recreated at repo root)
+.codex/
+.DS_Store
+
+# Common accidentals even if someone copies RE material upward
+extracted/
+runtime-profile/
+runtime-ui-*/
+*.mitm
+*.har
+*.pid
+isolated-chatgpt.*.log
+
+# Python / Node junk
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/

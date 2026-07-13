@@ -1,0 +1,17 @@
+interface:
+  display_name: "ChatGPT Pro Orchestrator"
+  short_description: "Parallel Pro workers in one ChatGPT app"
+  default_prompt: |
+    Use $chatgpt-pro-orchestrator to shard independent work across Pro chats
+    in a single ChatGPT desktop app (reuse if running, else launch one; never
+    multi-app). Cap at 3 worker windows, prune orphans, poll using Stop as the
+    generation signal, collect result envelopes, close workers after collect,
+    then reconcile and apply changes yourself.
+
+    Codebases: pack-codebase --format zip (source only; never node_modules,
+    dist/build/target/.next, extracted, runtime-profile, secrets). Put the
+    short assignment in the prompt and pass the zip with add-shard --attach.
+    Do not paste multi-hundred-KB trees. Bug audits: --envelope findings, then
+    host-confirm each finding before edits.
+policy:
+  allow_implicit_invocation: false
